@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>サンリオキャラおみくじ</title>
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="今日の推しサンリオキャラは…？" />
+  <meta name="twitter:description" content="タップして運命のサンリオキャラクターに出会おう！" />
+  <script>
+    const urls = [
+      "https://www.sanrio.co.jp/characters/hellokitty/",
+      "https://www.sanrio.co.jp/characters/mymelody/",
+      "https://www.sanrio.co.jp/characters/kuromi/",
+      "https://www.sanrio.co.jp/characters/cinnamoroll/",
+      "https://www.sanrio.co.jp/characters/pompompurin/",
+      "https://www.sanrio.co.jp/characters/pochacco/",
+      "https://www.sanrio.co.jp/characters/hangyodon/",
+      "https://www.sanrio.co.jp/characters/keroppi/",
+      "https://www.sanrio.co.jp/characters/badtzmaru/",
+      "https://www.sanrio.co.jp/characters/tuxedosam/",
+      "https://www.sanrio.co.jp/characters/kikilala/",
+      "https://www.sanrio.co.jp/characters/wishmemell/",
+      "https://www.sanrio.co.jp/characters/cogimyun/",
+      "https://www.sanrio.co.jp/characters/gudetama/",
+      "https://www.sanrio.co.jp/characters/kirimichan/"
+    ];
+    const randomUrl = urls[Math.floor(Math.random() * urls.length)];
+    window.location.replace(randomUrl + "?t=" + Date.now());
+  </script>
+</head>
+<body>
+  <p>サンリオキャラクターのページへ移動中...</p>
+</body>
+</html>
