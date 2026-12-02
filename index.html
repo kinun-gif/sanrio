@@ -8,34 +8,28 @@
   <meta name="twitter:description" content="タップして運命のサンリオキャラクターに出会おう！" />
   <script>
     const slugs = [
-      // 人気・定番・サンリオキャラクター大賞常連
+      // 定番・人気キャラクター
       "hellokitty", "mymelody", "kuromi", "cinnamoroll", "pompompurin",
       "pochacco", "hangyodon", "keroppi", "badtzmaru", "tuxedosam",
       "kikilala", "wishmemell", "cogimyun", "gudetama", "kirimichan",
       "pekkle", "my-sweet-piano", "marumofubiyori", "usahana", "charmmykitty",
       "bonbonribbon", "jewelpet", "aggretsuko", "showbyrock", "mewkledreamy",
-      "hapidanbui", "hanamaruobake", "gaopowerroo", "joetaro", "yoshikitty",
-      // 懐かしい・レトロ・80〜90年代キャラ
+      "hapidanbui", "hanamaruobake", "gaopowerroo", "yoshikitty",
+      // 懐かし・レトロキャラクター
       "minnanotabo", "pokopon", "osaru-no-monkichi", "pattyandjimmy", "goropikadon",
       "nya-ni-nyu-nye-nyon", "marroncream", "cheerychums", "freshpunch", "buttonnose",
       "zashikibuta", "noranekoland", "winkipinki", "pauapipipo", "tinypoem",
       "spottie-dottie", "seven-silly-dwarfs", "corocorokuririn", "pandapple", "chococat",
       "deardaniel", "mimmy", "sugarbunnies", "cinnamoangels", "lloromannic",
       "mashumaro", "tenohirakuma", "shinkansen", "landry", "pippo",
-      "picke-bicke", "keibunsha-the-vaudeville-duo", "the-vaudeville-duo", "hoshinowaguma", "weare-dinosaurs",
-      // 2000年代〜近年の人気・個性派キャラ
+      "picke-bicke", "the-vaudeville-duo", "hoshinowaguma", "weare-dinosaurs",
+      // 近年のキャラクター
       "kabukinyantaro", "rilurilufairilu", "beatcats", "buddypaddy", "petapeta-miniriy",
-      "bosanimal", "adotoni", "monmon", "cogimyon", "ebifurai",
-      "turibito", "puroland", "kumamimi", "pankunchi", "moukome",
-      "ichigoman", "darkgrapeman", "honeymomo", "strawberryking", "milk",
-      "mocha", "chiffon", "cappuccino", "espresso", "poron",
-      "azu", "baku", "flat", "piano", "muffin",
-      "scone", "bagel", "custard", "caramel", "whip"
+      "bosanimal", "adotoni", "ichigoman", "strawberryking"
     ];
 
     const randomSlug = slugs[Math.floor(Math.random() * slugs.length)];
-    const targetUrl = "https://www.sanrio.co.jp/characters/" + randomSlug + "/?t=" + Date.now();
-    window.location.replace(targetUrl);
+    window.location.replace("https://www.sanrio.co.jp/characters/" + randomSlug + "/");
   </script>
 </head>
 <body>
