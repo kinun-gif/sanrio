@@ -7,25 +7,35 @@
   <meta name="twitter:title" content="今日の推しサンリオキャラは…？" />
   <meta name="twitter:description" content="タップして運命のサンリオキャラクターに出会おう！" />
   <script>
-    const urls = [
-      "https://www.sanrio.co.jp/characters/hellokitty/",
-      "https://www.sanrio.co.jp/characters/mymelody/",
-      "https://www.sanrio.co.jp/characters/kuromi/",
-      "https://www.sanrio.co.jp/characters/cinnamoroll/",
-      "https://www.sanrio.co.jp/characters/pompompurin/",
-      "https://www.sanrio.co.jp/characters/pochacco/",
-      "https://www.sanrio.co.jp/characters/hangyodon/",
-      "https://www.sanrio.co.jp/characters/keroppi/",
-      "https://www.sanrio.co.jp/characters/badtzmaru/",
-      "https://www.sanrio.co.jp/characters/tuxedosam/",
-      "https://www.sanrio.co.jp/characters/kikilala/",
-      "https://www.sanrio.co.jp/characters/wishmemell/",
-      "https://www.sanrio.co.jp/characters/cogimyun/",
-      "https://www.sanrio.co.jp/characters/gudetama/",
-      "https://www.sanrio.co.jp/characters/kirimichan/"
+    const slugs = [
+      // 人気・定番・サンリオキャラクター大賞常連
+      "hellokitty", "mymelody", "kuromi", "cinnamoroll", "pompompurin",
+      "pochacco", "hangyodon", "keroppi", "badtzmaru", "tuxedosam",
+      "kikilala", "wishmemell", "cogimyun", "gudetama", "kirimichan",
+      "pekkle", "my-sweet-piano", "marumofubiyori", "usahana", "charmmykitty",
+      "bonbonribbon", "jewelpet", "aggretsuko", "showbyrock", "mewkledreamy",
+      "hapidanbui", "hanamaruobake", "gaopowerroo", "joetaro", "yoshikitty",
+      // 懐かしい・レトロ・80〜90年代キャラ
+      "minnanotabo", "pokopon", "osaru-no-monkichi", "pattyandjimmy", "goropikadon",
+      "nya-ni-nyu-nye-nyon", "marroncream", "cheerychums", "freshpunch", "buttonnose",
+      "zashikibuta", "noranekoland", "winkipinki", "pauapipipo", "tinypoem",
+      "spottie-dottie", "seven-silly-dwarfs", "corocorokuririn", "pandapple", "chococat",
+      "deardaniel", "mimmy", "sugarbunnies", "cinnamoangels", "lloromannic",
+      "mashumaro", "tenohirakuma", "shinkansen", "landry", "pippo",
+      "picke-bicke", "keibunsha-the-vaudeville-duo", "the-vaudeville-duo", "hoshinowaguma", "weare-dinosaurs",
+      // 2000年代〜近年の人気・個性派キャラ
+      "kabukinyantaro", "rilurilufairilu", "beatcats", "buddypaddy", "petapeta-miniriy",
+      "bosanimal", "adotoni", "monmon", "cogimyon", "ebifurai",
+      "turibito", "puroland", "kumamimi", "pankunchi", "moukome",
+      "ichigoman", "darkgrapeman", "honeymomo", "strawberryking", "milk",
+      "mocha", "chiffon", "cappuccino", "espresso", "poron",
+      "azu", "baku", "flat", "piano", "muffin",
+      "scone", "bagel", "custard", "caramel", "whip"
     ];
-    const randomUrl = urls[Math.floor(Math.random() * urls.length)];
-    window.location.replace(randomUrl + "?t=" + Date.now());
+
+    const randomSlug = slugs[Math.floor(Math.random() * slugs.length)];
+    const targetUrl = "https://www.sanrio.co.jp/characters/" + randomSlug + "/?t=" + Date.now();
+    window.location.replace(targetUrl);
   </script>
 </head>
 <body>
